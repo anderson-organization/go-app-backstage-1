@@ -29,7 +29,7 @@ func main() {
 			"time":     time.Now(),
 			"message":  "New attribute message for test cicd!!",
 			"env":      "dev",
-			"app_name": "go-app-backstage-1",
+			"app_name": "go-app-backstage-1-test",
 		})
 	}
 
